@@ -72,7 +72,7 @@ public class SecurityConfig {
                                 "/swagger-ui/**",
                                 "/swagger-ui.html",
                                 "/v3/api-docs/**",
-                                "a      /actuator/**",
+                                "/actuator/**",
                                 "/api/v1/gateway/**"
                         ).permitAll()
                         .anyRequest().authenticated()
