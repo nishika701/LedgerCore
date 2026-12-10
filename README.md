@@ -20,7 +20,8 @@ Account balances are further enforced at the database layer via Flyway-managed c
 
 ```mermaid
 flowchart LR
-    UI["React FinTech Console (Vite + Tailwind)"] -->|JWT Bearer| API["Spring Boot REST API"]
+    UI["React Fin
+    Tech Console (Vite + Tailwind)"] -->|JWT Bearer| API["Spring Boot REST API"]
     API --> AUTH["Spring Security + JWT Filter"]
     API --> TX["TransferService (@Version + @Retryable)"]
     TX --> DB[("PostgreSQL (Accounts, Transfers, Ledger, Outbox)")]
